@@ -30,11 +30,15 @@ $ pod install
 
 If you do not want to use CocoaPods, you can manually integrate SDK using the pre-built frameworks.
 
-Firstly, download frameworks in [releases page](https://github.com/leancloud/objc-sdk/releases) according to the platforms your app supported and the features you need. For example, if you want to enjoy IM on macOS, you should download the `AVOSCloudIM-macOS.framework.zip`.
+You can use our pre-built frameworks can be found at [releases page](https://github.com/leancloud/objc-sdk/releases). You should select frameworks according to the platforms your app supported and the features you need. For example, if you want to enjoy IM on macOS, you should download `AVOSCloud-macOS.framework.zip` and `AVOSCloudIM-macOS.framework.zip`.
+
+You can also build frameworks from scratch by yourself. Just clone the repository and execute command `ruby build-frameworks.rb`, then, you can find the product under `AVOS/AVOSCloud.xcodeproj/build`.
+
+Then, Extract frameworks from zip files. Remove platform suffix of file name. For example, you should rename the `AVOSCloud-iOS.framework` to `AVOSCloud.framework`.
 
 Drag frameworks in your project, and add them in "Linked Frameworks and Libraries" build phase.
 
-Then, add the system frameworks and libraries which SDK depends on:
+Then, add system frameworks and libraries below that SDK depends on:
 
 * libz
 * libc++
@@ -47,4 +51,4 @@ Then, add the system frameworks and libraries which SDK depends on:
 
 Set `-ObjC` flag in "Other Linker Flags" build setting.
 
-Enjoy our SDK!
+Now, enjoy our SDK!
