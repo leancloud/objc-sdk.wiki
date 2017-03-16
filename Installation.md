@@ -32,7 +32,7 @@ If you do not want to use CocoaPods, you can manually integrate SDK using the pr
 
 You can use our pre-built frameworks can be found at [releases page](https://github.com/leancloud/objc-sdk/releases). You should select frameworks according to the platforms your app supported and the features you need. For example, if you want to enjoy IM on macOS, you should download `AVOSCloud-macOS.framework.zip` and `AVOSCloudIM-macOS.framework.zip`.
 
-You can also build frameworks from scratch by yourself. Just clone the repository and execute command `ruby build-frameworks.rb`, then, you can find the product under `AVOS/AVOSCloud.xcodeproj/build`.
+You can also build frameworks from scratch by yourself. Just clone the repository and execute command `ruby build-framework.rb`, then, you can find the product under `AVOS/AVOSCloud.xcodeproj/build`.
 
 Then, Extract frameworks from zip files. Remove platform suffix of file name. For example, you should rename the `AVOSCloud-iOS.framework` to `AVOSCloud.framework`.
 
