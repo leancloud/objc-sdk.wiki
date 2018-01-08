@@ -8,3 +8,7 @@
 4. 将 objc 目录下的源文件拷贝到 SDK 的 AVOS/AVOSCloudIM/Commands 目录下；
 5. 执行 AVOS/AVOSCloudIM/Commands/subst.tcl 来修改代码中的符号前缀；
 6. 编译 IM 模块，确认是否一切正常。
+
+### IM 协议文档
+
+[点我](https://github.com/leancloud/avoscloud-push/blob/develop/push-server/doc/protocol.md)
