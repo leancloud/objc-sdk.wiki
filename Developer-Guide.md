@@ -11,4 +11,4 @@
 
 ### IM 协议文档
 
-[实时通信协议](https://github.com/leancloud/avoscloud-push/blob/develop/push-server/doc/protocol.md)
+[实时消息协议](https://github.com/leancloud/avoscloud-push/blob/develop/push-server/doc/protocol.md)
