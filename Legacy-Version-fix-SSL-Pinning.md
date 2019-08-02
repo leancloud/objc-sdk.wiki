@@ -1,6 +1,6 @@
 确认了 objc-sdk 有 websocket ssl pin 的版本范围：3.1.6 ～ 7.1.0
 
-源码修改方案：
+源码修改方案（[参考 PR](https://github.com/leancloud/objc-sdk/pull/334/files)）：
 
 * 删除 `AVIMWebSocketWrapper.m` 文件中的如下代码：
 
