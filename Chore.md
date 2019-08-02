@@ -1,1 +1,0 @@
-确认了 objc-sdk 有 websocket ssl pin 的版本范围：3.1.6 ～ 7.1.0
