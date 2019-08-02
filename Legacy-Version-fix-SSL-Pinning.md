@@ -15,9 +15,11 @@ if (self.security) {
 
 ```objc
 if (!_secure && self.readyState == AVIM_CONNECTING && aStream == _inputStream) {
+```
 
 替换为
 
+```objc
 BOOL usingPinnedCerts = [[_urlRequest AVIM_SSLPinnedCertificates] count] > 0;
 if ((!_secure || !usingPinnedCerts) && self.readyState == AVIM_CONNECTING && aStream == _inputStream) {
 ```
