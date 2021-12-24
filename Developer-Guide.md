@@ -78,7 +78,7 @@
 2. 将 clone 下来的第三方库 `checkout` 到想使用的版本，例如 `git checkout v3.19.1`
 3. 回到 `objc-sdk/` 目录，运行对应的命令更新第三方库，以 protobuf 为例：`./main.swift tplu protobuf`
 
-## 更新 IM 协议
+## （⚠️已废弃⚠️）更新 IM 协议
 
 目前 IM 采用 [Protobuf](https://developers.google.com/protocol-buffers/) 作为数据交换格式。Protobuf 需要一个文件来定义数据结构，通常该文件的后缀名为 `.proto`。目前 IM 协议的 [.proto](https://github.com/leancloud/avoscloud-push/blob/develop/protobuf-messages/resources/proto/messages2.proto.orig) 文件在 [avoscloud-push](https://github.com/leancloud/avoscloud-push) 仓库中维护。当 IM 协议有新的数据结构引入时，SDK 需要将 `.proto` 文件编译成目标平台的源文件。对于 Objective-C SDK，步骤如下：
 
