@@ -52,7 +52,9 @@
 
 #### pull-request
 
-运行 `./main.swift pr` 可以通过 [hub](https://hub.github.com) 来提交当前分支的 PR，第一次通过 `hub` 提交 PR 时，一般需要配置 [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)（直接运行一些 `hub` 的命令，然后依照提示配置 token），也可以参考 [hub-man](https://hub.github.com/hub.1.html) 的 **CONFIGURATION** 章节配置 token。
+运行 `./main.swift pr` 可以通过 [hub](https://hub.github.com) 来提交当前分支的 PR，第一次通过 `hub` 提交 PR 时，一般需要配置 [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)（可以直接运行一些 `hub` 的命令，然后依照提示配置 token），也可以参考 [hub-man](https://hub.github.com/hub.1.html) 的 **CONFIGURATION** 章节配置 token。
+
+> 运行该命令时，**如果出现卡住的情况**，一般可能是 hub 的 token 没有配置或配置不正确，建议直接使用 hub 运行相关命令，看看有无相关提示。
 
 #### pod-trunk
 
