@@ -58,6 +58,8 @@
 
 #### pod-trunk
 
+首先确认是否已经注册了 pod，可以通过运行 `pod trunk me` 查看相关信息。没注册的话，可以按照[官方文档](https://guides.cocoapods.org/making/getting-setup-with-trunk.html)去注册，然后让其它 owner 添加已注册的邮箱。
+
 运行 `./main.swift pt` 将新版本正式推到 pod 上，发布前的**人工检查项**如下：
 
 * 相关 PR 是否已经合并到了主分支
